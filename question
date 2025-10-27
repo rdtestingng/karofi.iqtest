@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyển hướng ngẫu nhiên</title>
+    <script>
+        window.onload = function() {
+            // Danh sách link đến các Google Form
+            const forms = [
+                "https://office.karofi.com/survey/start/5c3fb809-4dd8-4d20-a3d0-10517ea1f16f", // Thay bằng link Form 1
+                "https://office.karofi.com/survey/start/b47abfe4-014f-4eaf-89f4-87eaebc6d66c", // Thay bằng link Form 2
+                "https://office.karofi.com/survey/start/a43eb9f9-18b7-4972-909e-ffa277de0ee5"  // Thay bằng link Form 3
+            ];
+
+            // Chọn ngẫu nhiên một link
+            const randomForm = forms[Math.floor(Math.random() * forms.length)];
+
+            // Chuyển hướng người dùng
+            window.location.href = randomForm;
+        };
+    </script>
+</head>
+<body>
+    <h1>Đang chuyển hướng...</h1>
+    <p>Nếu bạn không được chuyển hướng, hãy <a id="manualLink" href="#">bấm vào đây</a>.</p>
+    <script>
+        const forms = [
+            "https://office.karofi.com/survey/start/5c3fb809-4dd8-4d20-a3d0-10517ea1f16f", // Thay bằng link Form 1
+            "https://office.karofi.com/survey/start/b47abfe4-014f-4eaf-89f4-87eaebc6d66c", // Thay bằng link Form 2
+            "https://office.karofi.com/survey/start/a43eb9f9-18b7-4972-909e-ffa277de0ee5"  // Thay bằng link Form 3
+        ];
+        document.getElementById('manualLink').href = forms[Math.floor(Math.random() * forms.length)];
+    </script>
+</body>
+</html>
